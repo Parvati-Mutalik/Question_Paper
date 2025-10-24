@@ -94,7 +94,7 @@ for paper_index in range(num_papers):
     answer_file = f"Answer_Key_{paper_index + 1}.docx"
     doc_key.save(answer_file)
 
-    print(f"✅ Generated: {output_file}")
-    print(f"✅ Generated: {answer_file}")
+    print(f" Generated: {output_file}")
+    print(f" Generated: {answer_file}")
 
-print("\n🎯 All requested papers have been generated successfully!")
+print("\n All requested papers have been generated successfully!")
